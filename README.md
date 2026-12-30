@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi all! 👋
+
+My name is Chaz (he/him) and I studied mechatronics engineering.
+I'm looking to create a collection of personal projects and coding examples to showcase my interests and skills. I want to display a wide range of different ideas like physical robots, system simulation and modelling, and simple spreadsheet tools.
+
+My favourite topics in engineering are dynamics and controls, if you want to discuss more feel free to reach out via LinkedIn or email!
+
+Email: chaz.savoy@unb.ca
+LinkedIn: www.linkedin.com/in/chaz-savoy-4a4007215
+
 
 <!--
 **Chazs1997/Chazs1997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
